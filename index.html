@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>secureBank- online Banking</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!--login screen-->
+    <div id="login-screen" class="screen active">
+        <div class="login-container">
+            <div class="bank-logo">
+                <h1>secureBank</h1>
+                <p>online Banking</p>
+                </div>
+                <form id="login-form">
+                    <h2>sign in</h2>
+                    <div class="input-group">
+                        <label for="username">username</label>
+                        <input type="text" id="username" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="password">password</label>
+                            <input type="password" id="password" required>
+                            </div>
+                            <button type="submit" class="btn-primary">login</button>
+                            <div class="login-footer">
+                                <a href="#">forgot password?</a>
+                                </div>
+                                </form>
+                                </div>
+                                </div>
+                                <!--dashboard screen-->
+                                <div id="dashboard-screen" class="screen">
+                                    <header class="dashboard-header">
+                                            <h1>secureBank</h1>
+                                            <div class="user-info">
+                                                <span id="user-name">joseph</span>
+                                                <button id="logout-btn" class="btn-secondary">logout</button>
+                                                </div>
+                                                </div>
+                                                </header>
+                                                <main class="dashboard-main">
+                                                    <div class="account-overview">
+                                                        <h2>account overview</h2>
+                                                        <div class="account-cards">
+                                                            <div class="account-card">
+                                                                <h3>checking account</h3>
+                                                                <p class="account-number">9135291406</p>
+                                                                <p class="account-balance">40,000 naira</p>
+                                                                </div>
+                                                                <div class="account-card">
+                                                                    <h3>savings account</h3>
+                                                                    <p class="account-number">9043601414</p>
+                                                                    <p class="account-balance">70,000 naira</p>
+                                                                    </div>
+                                                                    </div>
+                                                                    </div>
+                                                                    <div class="dashboard-actions">
+                                                                        <div class="action-card">
+                                                                            <h3>quick transfer</h3>
+                                                                            <form id="transfer-form">
+                                                                                <div class="input-group">
+                                                                                    <label for="recipient">recipient account</label>
+                                                                                    <input type="text" id="recipient" placeholder="account number" required>
+                                                                                    </div>
+                                                                                    <div class="input-group">
+                                                                                        <label for="amount">amount</label>
+                                                                                        <input type="number" id="amount" min="3" required>
+                                                                                        </div>
+                                                                                        <button type="submit" class="btn-primary">transfer</button>
+                                                                                        </form>
+                                                                                        </div>
+                                                                                        <div class="action-card">
+                                                                                            <h3>recent transactions</h3>
+                                                                                            
+                                                                                            <div id="transactions-list" class="transactions-list">
+                                                                                                <!--transactions will be populated by javascript-->
+                                                                                                </div>
+                                                                                                </div>
+                                                                                                </div>
+                                                                                                </main>
+                                                                                                </div>
+                                                                                                <script src="script.js"></script>
+    
+</body>
+</html>
